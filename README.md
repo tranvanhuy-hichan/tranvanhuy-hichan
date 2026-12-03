@@ -1,35 +1,25 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=205&amp;color=0:020617,35:0f172a,70:164e63,100:06b6d4&amp;text=TR%E1%BA%A6N%20V%C4%82N%20HUY&amp;fontColor=e2e8f0&amp;fontSize=38&amp;fontAlignY=36&amp;stroke=22d3ee&amp;strokeWidth=1&amp;desc=Software%20Developer%20%C2%B7%20Full-Stack%20%C2%B7%20Data%20Science%20%C2%B7%20AI%20Solutions&amp;descSize=13&amp;descAlignY=56&amp;descAlign=50&amp;descColor=22d3ee&amp;animation=fadeIn" alt="Trần Văn Huy" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=205&amp;color=0:020617,35:0f172a,70:164e63,100:06b6d4&amp;text=TR%E1%BA%A6N%20V%C4%82N%20HUY&amp;fontColor=e2e8f0&amp;fontSize=38&amp;fontAlignY=36&amp;stroke=22d3ee&amp;strokeWidth=1&amp;desc=Software%20Developer%20%C2%B7%20AI%20Solutions%20%C2%B7%20AI%20Agents%20%C2%B7%20Data%20Science&amp;descSize=13&amp;descAlignY=56&amp;descAlign=50&amp;descColor=22d3ee&amp;animation=scaleIn" alt="Trần Văn Huy" />
 </div>
 
-<a href="https://portfolio.tranvanhuy.io.vn" target="_blank">
-  <img align="right" height="230" width="310" alt="Developer coding animation" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" />
-</a>
-
-### ✦ About Me
+## About Me
 
 Hi, I'm **Trần Văn Huy** — a 3rd-year **Data Science & AI** student at **Da Nang University of Technology (DUT - UD)**, GPA **3.5 / 4.0**.
 
-- 💼 **Role:** Software Developer Intern @ **Digital Twin Group (MakeAI)**
-- 📍 **Location:** Da Nang, Vietnam
-- 🤖 **Focus:** production **AI agents** and full-stack systems that ship to real users
-- 🌐 **Portfolio:** [portfolio.tranvanhuy.io.vn](https://portfolio.tranvanhuy.io.vn)
+- **Role:** Software Developer Intern @ **Digital Twin Group (MakeAI)**
+- **Location:** Da Nang, Vietnam
+- **Focus:** production **AI agents** and full-stack systems that ship to real users
+- **Portfolio:** [portfolio.tranvanhuy.io.vn](https://portfolio.tranvanhuy.io.vn)
 
-<br clear="both" />
+## What I Build
 
----
+- **AI Agents & LLM Workflows** — production agents with async jobs, code-side retrieval and verification, and human approval, built for government workflows.
+- **GIS & Digital Transformation** — interactive 2D/3D spatial data platforms and enterprise process automation.
+- **Full-Stack Web Applications** — modern, reactive interfaces and performant frontends with Next.js, React and TypeScript.
+- **APIs & Backend Services** — build REST APIs, implement authentication, and support real-time communication with Spring Boot, Frappe, and Node.js.
+- **Hybrid Mobile Applications** — use Capacitor to package web applications for mobile devices while sharing the web codebase.
 
-## ⚡ What I Build
-
-- 🤖 **AI Agents & LLM Workflows** — production agents with async jobs, code-side retrieval and verification, and human approval, built for government workflows.
-- 🗺️ **GIS & Digital Transformation** — interactive 2D/3D spatial data platforms and enterprise process automation.
-- 🌐 **Full-Stack Web Applications** — modern, reactive interfaces and performant frontends with Next.js, React and TypeScript.
-- ⚙️ **Scalable Backend Systems** — RESTful APIs, auth workflows, clean architecture and real-time communication (Spring Boot, Frappe, Node.js).
-- 📱 **Cross-Platform Mobile Apps** — hybrid apps packaged with Capacitor for responsive, high-performance mobile deployment.
-
----
-
-## 🛠️ Tech Stack
+## Tech Stack
 
 <p align="center">
   <img src="https://img.shields.io/static/v1?label=&message=Java&color=000000&style=flat&logo=openjdk&logoColor=white" alt="Java" />
@@ -43,22 +33,19 @@ Hi, I'm **Trần Văn Huy** — a 3rd-year **Data Science & AI** student at **Da
   <img src="https://img.shields.io/static/v1?label=&message=PostgreSQL&color=222222&style=flat&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
   <img src="https://img.shields.io/static/v1?label=&message=PostGIS&color=222222&style=flat&logo=postgresql&logoColor=336791" alt="PostGIS" />
   <img src="https://img.shields.io/static/v1?label=&message=Redis&color=222222&style=flat&logo=redis&logoColor=FF4438" alt="Redis" />
+  <img src="https://img.shields.io/static/v1?label=&message=Linux&color=222222&style=flat&logo=linux&logoColor=FCC624" alt="Linux" />
   <img src="https://img.shields.io/static/v1?label=&message=Docker&color=222222&style=flat&logo=docker&logoColor=2496ED" alt="Docker" />
   <img src="https://img.shields.io/static/v1?label=&message=GitHub%20Actions&color=222222&style=flat&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
   <img src="https://img.shields.io/static/v1?label=&message=Agentic%20AI&color=222222&style=flat&logo=openai&logoColor=10A37F" alt="Agentic AI" />
 </p>
 
----
-
-## 📊 GitHub Analytics
+## GitHub Analytics
 
 <div align="center">
   <img width="49.5%" src="./metrics-streak.svg" alt="GitHub contribution streak" /><img width="49.5%" src="./metrics-languages.svg" alt="Most used programming languages" />
 </div>
 
----
-
-## 🤝 Connect with Me
+## Connect with Me
 
 <p align="center">
   <a target="_blank" href="https://portfolio.tranvanhuy.io.vn"><img width="38" height="38" src="https://img.icons8.com/doodle/40/000000/domain.png" alt="Portfolio" /></a>&nbsp;&nbsp;
