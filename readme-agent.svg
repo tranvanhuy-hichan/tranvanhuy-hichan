@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="190" height="106" viewBox="0 0 190 106">
+  <title>Animated flow through three connected nodes</title>
+  <style>
+    .pulse { display: none; }
+    @media (prefers-reduced-motion: no-preference) {
+      .pulse {
+        display: inline;
+        animation: travel 3.6s linear infinite;
+      }
+    }
+    @keyframes travel {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: -190; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="track" x1="0" y1="0" x2="190" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#164e63"/>
+      <stop offset=".52" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <path d="M29 65H54Q63 65 69 58L88 35Q95 27 102 35L121 58Q127 65 136 65H161"
+        pathLength="190" fill="none" stroke="url(#track)" stroke-width="2"/>
+  <path class="pulse" d="M29 65H54Q63 65 69 58L88 35Q95 27 102 35L121 58Q127 65 136 65H161"
+        pathLength="190" fill="none" stroke="#67e8f9" stroke-width="3"
+        stroke-linecap="round" stroke-dasharray="15 175" stroke-dashoffset="0"/>
+  <g fill="#0f172a" stroke-width="2">
+    <circle cx="29" cy="65" r="10" stroke="#0891b2"/>
+    <circle cx="95" cy="32" r="13" stroke="#22d3ee"/>
+    <circle cx="161" cy="65" r="10" stroke="#3b82f6"/>
+  </g>
+  <g fill="#67e8f9">
+    <circle cx="29" cy="65" r="3"/>
+    <path d="M95 24l2.1 5.9L103 32l-5.9 2.1L95 40l-2.1-5.9L87 32l5.9-2.1z"/>
+    <circle cx="161" cy="65" r="3"/>
+  </g>
+</svg>

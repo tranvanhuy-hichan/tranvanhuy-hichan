@@ -4,20 +4,23 @@
 
 ## About Me
 
-Hi, I'm **Trần Văn Huy** — a 3rd-year **Data Science & AI** student at **Da Nang University of Technology (DUT - UD)**, GPA **3.5 / 4.0**.
+<img align="right" width="180" height="101" src="./readme-agent.svg" alt="AI workflow with three connected nodes" />
 
-- **Role:** Software Developer Intern @ **Digital Twin Group (MakeAI)**
-- **Location:** Da Nang, Vietnam
-- **Focus:** production **AI agents** and full-stack systems that ship to real users
-- **Portfolio:** [portfolio.tranvanhuy.io.vn](https://portfolio.tranvanhuy.io.vn)
+I’m **Trần Văn Huy**, a software developer intern at **Digital Twin Group (MakeAI)** in Da Nang, Vietnam. I build **AI agents and full-stack applications** for real users.
+
+I’m also a third-year **Data Science & AI** student at **Da Nang University of Technology (DUT – UD)** with a **3.5 / 4.0 GPA**.
+
+[View portfolio →](https://portfolio.tranvanhuy.io.vn)
 
 ## What I Build
 
-- **AI Agents & LLM Workflows** — production agents with async jobs, code-side retrieval and verification, and human approval, built for government workflows.
-- **GIS & Digital Transformation** — interactive 2D/3D spatial data platforms and enterprise process automation.
-- **Full-Stack Web Applications** — modern, reactive interfaces and performant frontends with Next.js, React and TypeScript.
-- **APIs & Backend Services** — build REST APIs, implement authentication, and support real-time communication with Spring Boot, Frappe, and Node.js.
-- **Hybrid Mobile Applications** — use Capacitor to package web applications for mobile devices while sharing the web codebase.
+| Area | What I work on |
+| --- | --- |
+| **AI Agents & LLM Workflows** | Production agents for government workflows, with async jobs, retrieval, verification, and human approval. |
+| **GIS & Digital Transformation** | Interactive 2D/3D spatial data platforms and enterprise workflow automation. |
+| **Full-Stack Web Applications** | Responsive web applications built with Next.js, React, and TypeScript. |
+| **APIs & Backend Services** | REST APIs, authentication, and real-time communication with Spring Boot, Frappe, and Node.js. |
+| **Hybrid Mobile Applications** | Mobile apps packaged with Capacitor and built on a shared web codebase. |
 
 ## Tech Stack
 
@@ -43,6 +46,14 @@ Hi, I'm **Trần Văn Huy** — a 3rd-year **Data Science & AI** student at **Da
 
 <div align="center">
   <img width="49.5%" src="./metrics-streak.svg" alt="GitHub contribution streak" /><img width="49.5%" src="./metrics-languages.svg" alt="Most used programming languages" />
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./github-contribution-grid-snake.svg" />
+    <img width="100%" src="./github-contribution-grid-snake.svg" alt="GitHub contribution grid snake animation" />
+  </picture>
 </div>
 
 ## Connect with Me
