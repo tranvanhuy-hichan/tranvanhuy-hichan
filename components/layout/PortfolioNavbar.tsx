@@ -4,7 +4,7 @@ import React, { useEffect, useState } from 'react';
 import { Moon, Sun, Menu, X } from 'lucide-react';
 import LocaleSwitch from '@/components/portfolio/layout/LocaleSwitch';
 import { usePortfolioStore } from '@/lib/portfolio/store';
-import { STORE_URL, ROOT_DOMAIN } from '@/lib/site';
+import { STORE_URL, ROOT_DOMAIN, withBase } from '@/lib/site';
 
 export const MAIN_SITE = STORE_URL;
 
@@ -57,7 +57,7 @@ export default function PortfolioNavbar() {
       <div className="mx-auto flex max-w-[var(--page-max)] items-center justify-between gap-3 px-3 py-2.5 sm:px-6">
         <Link href="/" onClick={backToTop} className="flex shrink-0 items-center gap-2.5" aria-label="Về đầu trang">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/logo.png" alt="Trần Văn Huy" className="h-9 w-9 rounded-xl shadow-sm" />
+          <img src={withBase('/logo.png')} alt="Trần Văn Huy" className="h-9 w-9 rounded-xl shadow-sm" />
           <span className="flex flex-col leading-none">
             <span className="pf-heading whitespace-nowrap text-base sm:text-xl">Trần Văn <span className="pf-brand">Huy</span></span>
           </span>

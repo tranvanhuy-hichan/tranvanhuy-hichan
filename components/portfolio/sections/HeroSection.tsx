@@ -1,5 +1,6 @@
 'use client';
 import { useEffect, useState } from 'react';
+import { withBase } from '@/lib/site';
 import { usePortfolio } from '@/lib/portfolio/store';
 import { useSoundEffects } from '@/hooks/useSoundEffects';
 import { IconGithub, IconLinkedin, IconFacebook, IconMail, IconDownload, IconFolder } from '../icons/Icons';
@@ -119,7 +120,7 @@ export default function HeroSection() {
                 <IconFolder className="w-4 h-4 shrink-0" />
                 <span>{store.ui.viewProjects || 'Xem dự án'}</span>
               </a>
-              <a href={personal.cv} download className="pf-btn-ghost" id="hero-download-cv">
+              <a href={withBase(personal.cv)} download className="pf-btn-ghost" id="hero-download-cv">
                 <IconDownload className="w-4 h-4 shrink-0" />
                 <span className="truncate">{store.ui.downloadCv || 'Tải CV'}</span>
               </a>
@@ -144,7 +145,7 @@ export default function HeroSection() {
               <div className="relative max-w-xs sm:max-w-sm w-full -rotate-2">
                 <div className="absolute inset-0 translate-x-3 translate-y-3 rounded-[2rem] bg-brand-300" />
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={personal.avatar} alt={personal.name} className="relative w-full h-auto object-cover aspect-square rounded-[2rem] border-4 border-white shadow-xl" />
+                <img src={withBase(personal.avatar)} alt={personal.name} className="relative w-full h-auto object-cover aspect-square rounded-[2rem] border-4 border-white shadow-xl" />
               </div>
             ) : (
               <HeroIllustration className="w-full max-w-sm sm:max-w-md lg:max-w-none h-auto" />

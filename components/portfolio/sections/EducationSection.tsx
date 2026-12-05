@@ -1,5 +1,6 @@
 'use client';
 import { GraduationCap, Award } from 'lucide-react';
+import { withBase } from '@/lib/site';
 import SectionTitle from '../ui/SectionTitle';
 import { usePortfolio } from '@/lib/portfolio/store';
 
@@ -22,7 +23,7 @@ export default function EducationSection() {
                 <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl shrink-0 overflow-hidden bg-white border border-black/5">
                   {edu.logo ? (
                     // eslint-disable-next-line @next/next/no-img-element
-                    <img src={edu.logo} alt={edu.school} className="w-full h-full object-contain p-1.5" />
+                    <img src={withBase(edu.logo)} alt={edu.school} className="w-full h-full object-contain p-1.5" />
                   ) : edu.type === 'degree' ? (
                     <GraduationCap className="w-7 h-7 text-indigo-600" />
                   ) : (

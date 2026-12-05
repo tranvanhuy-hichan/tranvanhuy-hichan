@@ -11,3 +11,7 @@ export const ROOT_DOMAIN = process.env.NEXT_PUBLIC_ROOT_DOMAIN || 'tranvanhuy.io
 export const PORTFOLIO_URL = (process.env.NEXT_PUBLIC_PORTFOLIO_URL || `https://portfolio.${ROOT_DOMAIN}`).replace(/\/$/, '');
 export const STORE_URL = (process.env.NEXT_PUBLIC_STORE_URL || `https://www.${ROOT_DOMAIN}`).replace(/\/$/, '');
 export const PORTFOLIO_HOST = new URL(PORTFOLIO_URL).host;
+
+/** Tiền tố đường dẫn khi chạy dưới thư mục con (GitHub Pages: /ten-repo). Để trống khi chạy ở gốc domain. */
+export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || '';
+export const withBase = (p?: string) => (p && p.startsWith('/') && !p.startsWith('//') ? BASE_PATH + p : p);

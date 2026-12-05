@@ -1,5 +1,6 @@
 'use client';
 import Link from 'next/link';
+import { withBase } from '@/lib/site';
 import { useEffect, useState } from 'react';
 import { usePortfolio } from '@/lib/portfolio/store';
 import { getTechLogo } from '@/lib/portfolio/techLogos';
@@ -66,7 +67,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
                 <div className="pf-card overflow-hidden group cursor-zoom-in relative" onClick={() => setZoomImage(true)}>
                   <div className="relative bg-brand-100">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={currentImage} alt={project.title} className="w-full h-auto object-cover max-h-[440px]" />
+                    <img src={withBase(currentImage)} alt={project.title} className="w-full h-auto object-cover max-h-[440px]" />
                     <span className="absolute top-3 right-3 pf-pill bg-white/90 text-ink shadow-md opacity-0 group-hover:opacity-100 transition-opacity">
                       {isVi ? 'Phóng to ảnh' : 'Zoom image'}
                     </span>
@@ -92,7 +93,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
                           onClick={() => setActiveImage(i)}
                         >
                           {/* eslint-disable-next-line @next/next/no-img-element */}
-                          <img src={img} alt={`${project.title} ${i + 1}`} className="w-full h-full object-cover" />
+                          <img src={withBase(img)} alt={`${project.title} ${i + 1}`} className="w-full h-full object-cover" />
                         </button>
                       ))}
                     </div>
@@ -231,7 +232,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
                     <span key={tag} className={`pf-pill ${['pf-pill-sky', 'pf-pill-mint', 'pf-pill-sun', 'pf-pill-pink'][i % 4]}`}>
                       {getTechLogo(tag) && (
                         // eslint-disable-next-line @next/next/no-img-element
-                        <img src={getTechLogo(tag)!} alt="" className="w-3.5 h-3.5 object-contain shrink-0 rounded-sm bg-white p-px" loading="lazy" />
+                        <img src={withBase(getTechLogo(tag)!)} alt="" className="w-3.5 h-3.5 object-contain shrink-0 rounded-sm bg-white p-px" loading="lazy" />
                       )}
                       <span>{tag}</span>
                     </span>
@@ -301,7 +302,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
             <button type="button" className="absolute left-4 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white text-ink text-xl font-black flex items-center justify-center cursor-pointer hover:bg-brand-100" aria-label="Previous image" onClick={(e) => { e.stopPropagation(); stepImage(-1); }}>‹</button>
           )}
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={currentImage} alt={project.title} className="max-w-full max-h-[88vh] object-contain rounded-2xl shadow-2xl border-4 border-white" />
+          <img src={withBase(currentImage)} alt={project.title} className="max-w-full max-h-[88vh] object-contain rounded-2xl shadow-2xl border-4 border-white" />
           {galleryImages.length > 1 && (
             <button type="button" className="absolute right-4 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white text-ink text-xl font-black flex items-center justify-center cursor-pointer hover:bg-brand-100" aria-label="Next image" onClick={(e) => { e.stopPropagation(); stepImage(1); }}>›</button>
           )}

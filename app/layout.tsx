@@ -4,7 +4,7 @@ import './globals.css';
 import PortfolioShell from '@/components/portfolio/layout/PortfolioShell';
 import PortfolioNavbar from '@/components/layout/PortfolioNavbar';
 import PortfolioFooter from '@/components/layout/PortfolioFooter';
-import { PORTFOLIO_URL, STORE_URL, BRAND } from '@/lib/site';
+import { PORTFOLIO_URL, STORE_URL, BRAND, withBase } from '@/lib/site';
 
 const SITE = PORTFOLIO_URL;
 
@@ -16,8 +16,8 @@ export const metadata: Metadata = {
   description: 'Portfolio của Trần Văn Huy: kinh nghiệm, dự án, kỹ năng, học vấn và thông tin liên hệ.',
   authors: [{ name: 'Trần Văn Huy' }],
   alternates: { canonical: SITE },
-  manifest: '/manifest.json',
-  icons: { icon: [{ url: '/favicon.ico' }, { url: '/favicon.svg', type: 'image/svg+xml' }], apple: '/apple-touch-icon.png' },
+  manifest: withBase('/manifest.json'),
+  icons: { icon: [{ url: withBase('/favicon.ico') }, { url: withBase('/favicon.svg'), type: 'image/svg+xml' }], apple: withBase('/apple-touch-icon.png') },
   openGraph: {
     type: 'website',
     siteName: 'Trần Văn Huy | Portfolio',

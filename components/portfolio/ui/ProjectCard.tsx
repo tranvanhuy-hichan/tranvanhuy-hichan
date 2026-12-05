@@ -1,5 +1,6 @@
 'use client';
 import Link from 'next/link';
+import { withBase } from '@/lib/site';
 import { usePortfolio } from '@/lib/portfolio/store';
 import { IconGithub, IconExternal } from '../icons/Icons';
 import { getTechLogo } from '@/lib/portfolio/techLogos';
@@ -19,7 +20,7 @@ export default function ProjectCard({ project, onZoomImage }: { project: any; on
       <Link href={href} className="project-img-wrapper aspect-video relative overflow-hidden block bg-brand-100 cursor-pointer">
         {project.image ? (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={project.image} alt={project.title} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+          <img src={withBase(project.image)} alt={project.title} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
         ) : (
           <div className="w-full h-full flex items-center justify-center font-black text-4xl text-white bg-gradient-to-br from-brand-400 to-brand-600">
             &lt;/&gt;
@@ -87,7 +88,7 @@ export default function ProjectCard({ project, onZoomImage }: { project: any; on
               <span key={tag} className={`pf-pill ${PILLS[i % PILLS.length]}`}>
                 {getTechLogo(tag) && (
                   // eslint-disable-next-line @next/next/no-img-element
-                  <img src={getTechLogo(tag)!} alt="" className="w-3.5 h-3.5 object-contain shrink-0 rounded-sm bg-white p-px" loading="lazy" />
+                  <img src={withBase(getTechLogo(tag)!)} alt="" className="w-3.5 h-3.5 object-contain shrink-0 rounded-sm bg-white p-px" loading="lazy" />
                 )}
                 <span>{tag}</span>
               </span>

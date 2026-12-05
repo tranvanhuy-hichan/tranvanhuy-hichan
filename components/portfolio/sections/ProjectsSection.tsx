@@ -1,5 +1,6 @@
 'use client';
 import { useState } from 'react';
+import { withBase } from '@/lib/site';
 import SectionTitle from '../ui/SectionTitle';
 import ProjectCard from '../ui/ProjectCard';
 import { usePortfolio } from '@/lib/portfolio/store';
@@ -99,7 +100,7 @@ export default function ProjectsSection() {
             ✕
           </button>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={zoomImageUrl} className="max-w-full max-h-[90vh] object-contain rounded-lg shadow-2xl select-none" alt="Zoomed project preview" />
+          <img src={withBase(zoomImageUrl)} className="max-w-full max-h-[90vh] object-contain rounded-lg shadow-2xl select-none" alt="Zoomed project preview" />
         </div>
       )}
     </section>

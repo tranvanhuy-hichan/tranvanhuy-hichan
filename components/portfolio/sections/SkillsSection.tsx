@@ -1,5 +1,6 @@
 'use client';
 import SectionTitle from '../ui/SectionTitle';
+import { withBase } from '@/lib/site';
 import { usePortfolio } from '@/lib/portfolio/store';
 
 export default function SkillsSection() {
@@ -37,7 +38,7 @@ export default function SkillsSection() {
               <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl p-1.5 flex items-center justify-center bg-white border border-black/5 group-hover:scale-110 transition-transform shrink-0">
                 {skill.logo ? (
                   // eslint-disable-next-line @next/next/no-img-element
-                  <img src={skill.logo} alt={skill.name} className="w-full h-full object-contain" />
+                  <img src={withBase(skill.logo)} alt={skill.name} className="w-full h-full object-contain" />
                 ) : (
                   <span className="text-sm font-black text-brand-600">•</span>
                 )}

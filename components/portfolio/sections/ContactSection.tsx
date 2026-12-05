@@ -6,7 +6,7 @@ import { IconGithub, IconLinkedin, IconFacebook, IconMail, IconQrCode, IconDownl
 import { usePortfolio } from '@/lib/portfolio/store';
 import { useContactForm } from '@/hooks/useContactForm';
 import { useSoundEffects } from '@/hooks/useSoundEffects';
-import { PORTFOLIO_URL, PORTFOLIO_HOST } from '@/lib/site';
+import { PORTFOLIO_URL, PORTFOLIO_HOST, withBase } from '@/lib/site';
 
 export default function ContactSection() {
   const store = usePortfolio();
@@ -147,7 +147,7 @@ export default function ContactSection() {
               </div>
             </div>
 
-            <a href={p.cv} download className="pf-btn-ghost w-full">
+            <a href={withBase(p.cv)} download className="pf-btn-ghost w-full">
               <IconDownload className="w-4 h-4 shrink-0" />
               <span>{store.ui.downloadCv || 'Tải CV'}</span>
             </a>
