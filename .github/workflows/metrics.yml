@@ -21,7 +21,7 @@ jobs:
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           user: tranvanhuy-hichan
-          filename: metrics-languages.svg
+          filename: assets/metrics-languages.svg
           config_timezone: Asia/Ho_Chi_Minh
           base: ""
           plugin_languages: yes

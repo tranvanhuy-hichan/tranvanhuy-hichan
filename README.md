@@ -4,7 +4,7 @@
 
 ## About Me
 
-<img align="right" width="180" height="101" src="./readme-agent.svg" alt="AI workflow with three connected nodes" />
+<img align="right" width="180" height="101" src="./assets/readme-agent.svg" alt="AI workflow with three connected nodes" />
 
 I’m **Trần Văn Huy**, a software developer intern at **Digital Twin Group (MakeAI)** in Da Nang, Vietnam. I build **AI agents and full-stack applications** for real users.
 
@@ -45,14 +45,14 @@ I’m also a third-year **Data Science & AI** student at **Da Nang University of
 ## GitHub Analytics
 
 <div align="center">
-  <img width="49.5%" src="./metrics-streak.svg" alt="GitHub contribution streak" /><img width="49.5%" src="./metrics-languages.svg" alt="Most used programming languages" />
+  <img width="49.5%" src="./assets/metrics-streak.svg" alt="GitHub contribution streak" /><img width="49.5%" src="./assets/metrics-languages.svg" alt="Most used programming languages" />
 </div>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./github-contribution-grid-snake.svg" />
-    <img width="100%" src="./github-contribution-grid-snake.svg" alt="GitHub contribution grid snake animation" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-contribution-grid-snake.svg" />
+    <img width="100%" src="./assets/github-contribution-grid-snake.svg" alt="GitHub contribution grid snake animation" />
   </picture>
 </div>
 
