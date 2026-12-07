@@ -9,25 +9,23 @@
    ===================================================================== */
 :root {
   /* Max content width of every page (one place to change it); matches the shop page. */
-  --page-max: 84rem;
+  --page-max: 88rem;
   --pf-bg: #f8f5ef;
   --pf-surface: #ffffff;
   --pf-surface-2: #f1ece2;
   --pf-text: #14213d;
   --pf-soft: #435172;
   --pf-mute: #66718c;
-  --pf-line: rgba(20, 33, 61, 0.1);
+  --pf-line: rgba(20, 33, 61, 0.12);
+  --pf-line-strong: rgba(20, 33, 61, 0.22);
   --pf-brand-text: #0369a1;
   --pf-brand-soft: #d9f1ff;
   --pf-blob: #d9f1ff;
-  --pf-shadow: 0 12px 32px -14px rgba(20, 33, 61, 0.22);
-  --pf-shadow-lg: 0 24px 48px -18px rgba(14, 116, 180, 0.35);
+  --pf-shadow: 0 1px 2px rgba(20, 33, 61, 0.06);
+  --pf-shadow-lg: 0 10px 28px -10px rgba(20, 33, 61, 0.14), 0 2px 6px -1px rgba(20, 33, 61, 0.05);
   --pf-dock: #14213d;
   --pf-nav: #f8f5ef;
   color-scheme: light;
-}
-@media (min-width: 1700px) {
-  :root { --page-max: 100rem; }
 }
 html.dark {
   --pf-bg: #07122a;
@@ -36,12 +34,13 @@ html.dark {
   --pf-text: #eef4ff;
   --pf-soft: #b9c7e6;
   --pf-mute: #93a4c8;
-  --pf-line: rgba(255, 255, 255, 0.1);
+  --pf-line: rgba(255, 255, 255, 0.11);
+  --pf-line-strong: rgba(255, 255, 255, 0.22);
   --pf-brand-text: #7dd3fc;
   --pf-brand-soft: rgba(56, 189, 248, 0.16);
   --pf-blob: #10224a;
-  --pf-shadow: 0 12px 32px -14px rgba(0, 0, 0, 0.6);
-  --pf-shadow-lg: 0 24px 48px -18px rgba(0, 0, 0, 0.7);
+  --pf-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --pf-shadow-lg: 0 14px 32px -12px rgba(0, 0, 0, 0.55);
   --pf-dock: #10224a;
   --pf-nav: #07122a;
   color-scheme: dark;
@@ -56,7 +55,7 @@ html.dark {
   body {
     background-color: var(--pf-bg);
     color: var(--pf-text);
-    font-family: 'Nunito', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    font-family: 'Segoe UI Variable Text', 'Segoe UI', 'Inter', 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
     overflow-x: hidden;
     line-height: 1.6;
     -webkit-font-smoothing: antialiased;
@@ -84,9 +83,9 @@ html.dark {
   .pf-brand { color: var(--pf-brand-text); }
   .pf-bd { border-color: var(--pf-line); }
   .pf-heading {
-    font-weight: 900;
-    letter-spacing: -0.02em;
-    line-height: 1.1;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    line-height: 1.15;
     color: var(--pf-text);
   }
 
@@ -94,20 +93,18 @@ html.dark {
   .pf-card {
     background: var(--pf-surface);
     border: 1px solid var(--pf-line);
-    border-radius: 1.5rem;
+    border-radius: 8px;
     box-shadow: var(--pf-shadow);
-  }
-  .pf-card-hover {
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
   }
   .pf-card-hover:hover {
-    transform: translateY(-4px);
+    border-color: var(--pf-line-strong);
     box-shadow: var(--pf-shadow-lg);
   }
   .pf-inset {
     background: var(--pf-surface-2);
     border: 1px solid var(--pf-line);
-    border-radius: 1rem;
+    border-radius: 6px;
   }
 
   /* Buttons */
@@ -116,19 +113,18 @@ html.dark {
     align-items: center;
     justify-content: center;
     gap: 0.5rem;
-    padding: 0.7rem 1.4rem;
-    border-radius: 9999px;
-    background: #0284c7;
+    padding: 0.5rem 1.25rem;
+    border-radius: 4px;
+    background: #0ea5e9;
     color: #fff;
-    font-weight: 800;
+    font-weight: 600;
     font-size: 0.875rem;
-    box-shadow: 0 10px 22px -10px rgba(2, 132, 199, 0.8);
-    transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    border: 1px solid transparent;
+    transition: background-color 0.15s ease, opacity 0.15s ease;
     cursor: pointer;
   }
   .pf-btn:hover:not(:disabled) {
-    background: #0369a1;
-    transform: translateY(-2px);
+    background: #0284c7;
   }
   .pf-btn:disabled { opacity: 0.6; cursor: not-allowed; }
   .pf-btn-ghost {
@@ -136,20 +132,19 @@ html.dark {
     align-items: center;
     justify-content: center;
     gap: 0.5rem;
-    padding: 0.7rem 1.3rem;
-    border-radius: 9999px;
+    padding: 0.5rem 1.25rem;
+    border-radius: 4px;
     background: var(--pf-surface);
     color: var(--pf-text);
-    border: 2px solid var(--pf-line);
-    font-weight: 800;
+    border: 1px solid var(--pf-line);
+    font-weight: 600;
     font-size: 0.875rem;
-    transition: transform 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
     cursor: pointer;
   }
   .pf-btn-ghost:hover {
-    border-color: #0ea5e9;
-    color: var(--pf-brand-text);
-    transform: translateY(-2px);
+    background: var(--pf-surface-2);
+    border-color: var(--pf-line-strong);
   }
   .pf-icon-btn {
     width: 2.5rem;
@@ -158,18 +153,16 @@ html.dark {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    border-radius: 9999px;
+    border-radius: 6px;
     background: var(--pf-surface);
     color: var(--pf-soft);
     border: 1px solid var(--pf-line);
-    box-shadow: var(--pf-shadow);
-    transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
+    transition: background-color 0.15s ease, color 0.15s ease;
     cursor: pointer;
   }
   .pf-icon-btn:hover {
-    background: #0ea5e9;
-    color: #fff;
-    transform: translateY(-2px);
+    background: var(--pf-surface-2);
+    color: var(--pf-text);
   }
 
   /* Pills / tags */
@@ -177,10 +170,10 @@ html.dark {
     display: inline-flex;
     align-items: center;
     gap: 0.35rem;
-    padding: 0.2rem 0.7rem;
-    border-radius: 9999px;
+    padding: 0.2rem 0.55rem;
+    border-radius: 4px;
     font-size: 0.75rem;
-    font-weight: 700;
+    font-weight: 600;
     background: var(--pf-surface-2);
     color: var(--pf-soft);
     border: 1px solid var(--pf-line);
@@ -190,10 +183,10 @@ html.dark {
     display: inline-flex;
     align-items: center;
     gap: 0.35rem;
-    padding: 0.25rem 0.8rem;
-    border-radius: 9999px;
+    padding: 0.2rem 0.55rem;
+    border-radius: 4px;
     font-size: 0.75rem;
-    font-weight: 800;
+    font-weight: 600;
     white-space: nowrap;
   }
   .pf-pill-sky { background: #d9f1ff; color: #075985; }
@@ -210,40 +203,40 @@ html.dark {
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
-    padding: 0.5rem 1rem;
-    border-radius: 9999px;
+    padding: 0.4rem 0.9rem;
+    border-radius: 4px;
     font-size: 0.8125rem;
-    font-weight: 800;
+    font-weight: 600;
     background: var(--pf-surface);
     color: var(--pf-soft);
     border: 1px solid var(--pf-line);
-    transition: all 0.2s ease;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
     cursor: pointer;
   }
-  .pf-tab:hover { border-color: #0ea5e9; color: var(--pf-brand-text); }
+  .pf-tab:hover { background: var(--pf-surface-2); color: var(--pf-text); }
   .pf-tab.is-active {
-    background: #0284c7;
-    border-color: #0284c7;
+    background: #0ea5e9;
+    border-color: #0ea5e9;
     color: #fff;
-    box-shadow: 0 8px 18px -8px rgba(2, 132, 199, 0.8);
   }
 
   /* Form */
   .pf-input {
     width: 100%;
     padding: 0.75rem 1rem;
-    border-radius: 1rem;
+    border-radius: 4px;
     font-size: 0.875rem;
-    font-weight: 600;
-    background: var(--pf-surface-2);
+    font-weight: 400;
+    background: var(--pf-surface);
     color: var(--pf-text);
-    border: 2px solid transparent;
+    border: 1px solid var(--pf-line-strong);
+    border-bottom-color: var(--pf-mute);
     outline: none;
-    transition: border-color 0.2s ease, background 0.2s ease;
+    transition: border-color 0.15s ease;
   }
-  .pf-input::placeholder { color: var(--pf-mute); font-weight: 500; }
-  .pf-input:focus { border-color: #0ea5e9; background: var(--pf-surface); }
-  .pf-input.has-error { border-color: #ef4444; }
+  .pf-input::placeholder { color: var(--pf-mute); font-weight: 400; }
+  .pf-input:focus { border-bottom: 2px solid #0ea5e9; padding-bottom: calc(0.75rem - 1px); }
+  .pf-input.has-error { border-color: #ef4444; border-bottom-color: #ef4444; }
 
   /* Skeleton loading */
   @keyframes pf-shimmer {
@@ -286,24 +279,24 @@ html.dark {
     border-bottom: 1px solid var(--pf-line);
   }
   .pf-nav-link {
-    padding: 0.4rem 0.9rem;
-    border-radius: 9999px;
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
     font-size: 0.875rem;
-    font-weight: 800;
+    font-weight: 500;
     color: var(--pf-soft);
     white-space: nowrap;
     transition: background 0.2s ease, color 0.2s ease;
     cursor: pointer;
   }
-  .pf-nav-link:hover { color: var(--pf-brand-text); background: var(--pf-brand-soft); }
-  .pf-nav-link.is-active { color: #fff; background: #0284c7; }
+  .pf-nav-link:hover { color: var(--pf-text); background: var(--pf-surface-2); }
+  .pf-nav-link.is-active { color: var(--pf-brand-text); background: var(--pf-brand-soft); font-weight: 600; }
 
   /* Floating dock */
   .pf-dock {
     background: var(--pf-dock);
     border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: 9999px;
-    box-shadow: 0 18px 40px -12px rgba(7, 18, 42, 0.55);
+    border-radius: 10px;
+    box-shadow: var(--pf-shadow-lg);
   }
   .pf-dock-btn {
     position: relative;
@@ -312,12 +305,12 @@ html.dark {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    border-radius: 9999px;
+    border-radius: 6px;
     color: #c7d6f2;
     transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
     cursor: pointer;
   }
-  .pf-dock-btn:hover { transform: translateY(-4px) scale(1.1); color: #fff; background: rgba(255, 255, 255, 0.1); }
+  .pf-dock-btn:hover { color: #fff; background: rgba(255, 255, 255, 0.1); }
   .pf-dock-btn.is-active { background: #0ea5e9; color: #fff; }
   .pf-dock-btn .pf-tip {
     position: absolute;
@@ -343,7 +336,7 @@ html.dark {
   .pf-sticker {
     transition: transform 0.3s ease;
   }
-  .pf-sticker:hover { transform: rotate(0deg) scale(1.04) !important; }
+  .pf-sticker:hover { transform: none !important; }
   .pf-cloud { fill: rgba(255, 255, 255, 0.22); }
   .pf-dots {
     background-image: radial-gradient(var(--pf-line) 1.5px, transparent 1.5px);
@@ -391,7 +384,7 @@ html.dark {
   top: 0;
   left: 0;
   height: 3px;
-  background: linear-gradient(90deg, #38bdf8, #0284c7);
+  background: #0ea5e9;
   z-index: 100;
   transition: width 0.05s linear;
 }
@@ -481,3 +474,11 @@ a, button, [role="button"], [role="tab"], summary, label, select, input[type="ra
 @media (prefers-reduced-motion: reduce) {
   .animate-shop-marquee { animation: none; }
 }
+
+/* ===================== FLUENT 2 (đồng bộ với store) =====================
+   Bố cục giữ nguyên; chỉ đổi hình thức: góc bo nhỏ, chữ đậm vừa, không nảy khi hover. */
+body .rounded-3xl, body .rounded-2xl, body .rounded-\[2rem\], body .rounded-\[2\.5rem\] { border-radius: 8px; }
+body .rounded-xl { border-radius: 6px; }
+body .font-black { font-weight: 700; }
+body .font-extrabold { font-weight: 600; }
+body .hover\:-translate-y-1:hover, body .hover\:-translate-y-0\.5:hover { transform: none; }

@@ -31,7 +31,7 @@ export const metadata: Metadata = {
 // One theme mechanism: `html.dark` class, persisted in localStorage `theme`, default = system preference.
 const themeScript = `try{var t=localStorage.getItem('theme');if(!t){var m=document.cookie.match(/(?:^|; )ht_theme=(dark|light)/);if(m)t=m[1];}var d=t?t==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;var c=document.documentElement.classList;c.toggle('dark',d);c.toggle('light',!d);}catch(e){}`;
 
-// The portfolio is the founder's profile; the store (HTStudio) is the organization. The two point at each other.
+// The portfolio is the founder's profile; the store (Toolora) is the organization. The two point at each other.
 const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -67,7 +67,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-        <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
       </head>
       <body>
         <PortfolioShell>
