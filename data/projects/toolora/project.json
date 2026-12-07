@@ -1,0 +1,77 @@
+{
+  "id": 14,
+  "category": "fullstack",
+  "featured": true,
+  "showInitial": true,
+  "order": 0,
+  "internal": false,
+  "time": "05-2026 – Present",
+  "demo": "https://www.tranvanhuy.io.vn",
+  "tags": [
+    "Next.js",
+    "TypeScript",
+    "PostgreSQL",
+    "Tailwind CSS",
+    "PayOS",
+    "Google OAuth",
+    "Cloudinary"
+  ],
+  "en": {
+    "title": "Toolora — Digital Products & Free Tools Platform",
+    "description": "A full-stack personal platform that brings online invitations, landing page templates, an ATS-ready CV builder, 30 free browser tools and a local AI assistant into one product, built with Next.js and PostgreSQL.",
+    "longDesc": "Toolora is the website behind tranvanhuy.io.vn. It groups several products under one account and one design system: online wedding and event invitations with per-guest links, RSVP and QR gift codes; a catalogue of landing page templates by industry; a CV studio that exports sharp PDFs; and 30 free tools (PDF merge, image compression, AI background removal, ID photos, Gross-to-Net salary, VietQR, OCR, a Vietnamese address lookup after the administrative merger and a logo and icon library). It also hosts documentation, a blog, a booking and contact inbox, a workspace to manage projects, orders and leads, and the page for Nestor, an open-source local AI assistant. Payments run through PayOS, images through Cloudinary, and sign-in through Google OAuth. The interface follows Fluent 2 across every module.",
+    "role": "A personal project I designed and built entirely on my own, from database design and APIs to interface, payments and deployment.",
+    "responsibilities": [
+      "Designed the PostgreSQL schema and the REST API for invitations, orders, sites, contacts and bookings",
+      "Built the Next.js App Router and TypeScript application with a shared Fluent 2 design system across all modules",
+      "Integrated PayOS payments, Google OAuth sign-in, Cloudinary image storage and rate limiting",
+      "Built the free tools, running heavy work such as PDF handling, OCR and background removal in the browser",
+      "Built the admin area with a shared inbox, contact storage and a booking block for landing pages"
+    ],
+    "engineeringDecisions": [
+      {
+        "decision": "Run image and PDF tools in the browser",
+        "reason": "Files never leave the user's device, which protects privacy and removes server cost for heavy processing."
+      },
+      {
+        "decision": "One design system and one account across every module",
+        "reason": "Invitations, CV, tools and workspace feel like one product, and a new module reuses the same components and tokens."
+      }
+    ],
+    "challengesAndSolutions": [
+      {
+        "challenge": "Keeping many products consistent while they grow at different speeds.",
+        "solution": "Centralised the module list, navigation and accent colours in one registry, so the header, the ecosystem menu and the home page read from the same source."
+      }
+    ]
+  },
+  "vi": {
+    "title": "Toolora — Nền tảng sản phẩm số & công cụ miễn phí",
+    "description": "Nền tảng full-stack cá nhân gom thiệp mời online, mẫu landing page, trình tạo CV chuẩn ATS, 30 công cụ miễn phí chạy trên trình duyệt và trợ lý AI cục bộ vào một sản phẩm, xây dựng bằng Next.js và PostgreSQL.",
+    "longDesc": "Toolora là website đứng sau tranvanhuy.io.vn. Nhiều sản phẩm dùng chung một tài khoản và một hệ giao diện: thiệp cưới, sự kiện online với link theo từng khách, RSVP và mã QR mừng cưới; kho mẫu landing page theo ngành; CV Studio xuất PDF sắc nét; và 30 công cụ miễn phí (gộp PDF, nén ảnh, xoá phông bằng AI, ảnh thẻ, tính lương Gross sang Net, VietQR, OCR, tra địa chỉ sau sáp nhập, kho logo và icon). Ngoài ra còn có tài liệu, blog, hộp thư liên hệ và đặt lịch, Workspace quản lý dự án, đơn hàng và khách quan tâm, cùng trang giới thiệu Nestor, trợ lý AI mã nguồn mở chạy trên máy. Thanh toán qua PayOS, ảnh qua Cloudinary, đăng nhập bằng Google OAuth. Giao diện theo Fluent 2 trên mọi phân hệ.",
+    "role": "Dự án cá nhân do tôi tự thiết kế và xây dựng toàn bộ, từ cơ sở dữ liệu, API đến giao diện, thanh toán và triển khai.",
+    "responsibilities": [
+      "Thiết kế cơ sở dữ liệu PostgreSQL và REST API cho thiệp mời, đơn hàng, website, liên hệ và đặt lịch",
+      "Xây dựng ứng dụng Next.js App Router và TypeScript với hệ giao diện Fluent 2 dùng chung cho mọi phân hệ",
+      "Tích hợp thanh toán PayOS, đăng nhập Google OAuth, lưu ảnh Cloudinary và giới hạn tần suất truy cập",
+      "Xây dựng các công cụ miễn phí, xử lý nặng như PDF, OCR và xoá phông ngay trên trình duyệt",
+      "Xây dựng trang quản trị với hộp thư chung, lưu liên hệ và khối đặt lịch cho landing page"
+    ],
+    "engineeringDecisions": [
+      {
+        "decision": "Chạy công cụ ảnh và PDF ngay trên trình duyệt",
+        "reason": "File không rời khỏi máy người dùng, vừa bảo vệ riêng tư vừa không tốn chi phí máy chủ cho tác vụ nặng."
+      },
+      {
+        "decision": "Một hệ giao diện và một tài khoản cho mọi phân hệ",
+        "reason": "Thiệp, CV, công cụ và Workspace giống một sản phẩm duy nhất, phân hệ mới dùng lại được component và token có sẵn."
+      }
+    ],
+    "challengesAndSolutions": [
+      {
+        "challenge": "Giữ nhiều sản phẩm nhất quán khi mỗi cái phát triển với tốc độ khác nhau.",
+        "solution": "Gom danh sách phân hệ, điều hướng và màu nhấn vào một registry duy nhất, để thanh trên, menu hệ sinh thái và trang chủ cùng đọc từ một nguồn."
+      }
+    ]
+  }
+}

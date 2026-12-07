@@ -16,7 +16,7 @@ I’m also a third-year **Data Science & AI** student at **Da Nang University of
 
 | Area | What I work on |
 | --- | --- |
-| **AI Agents & LLM Workflows** | Production agents for government workflows, with async jobs, retrieval, verification, and human approval. |
+| **AI Agents & LLM Workflows** | Production agents with async jobs, retrieval, verification, and human approval. |
 | **GIS & Digital Transformation** | Interactive 2D/3D spatial data platforms and enterprise workflow automation. |
 | **Full-Stack Web Applications** | Responsive web applications built with Next.js, React, and TypeScript. |
 | **APIs & Backend Services** | REST APIs, authentication, and real-time communication with Spring Boot, Frappe, and Node.js. |

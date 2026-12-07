@@ -1,53 +1,19 @@
 [
   {
-    "icon": "🌐",
+    "icon": "🤖",
     "tags": [
-      "Next.js",
-      "TypeScript",
-      "React",
-      "Tailwind CSS"
+      "Agentic AI",
+      "LLM",
+      "Python",
+      "RAG-style retrieval"
     ],
     "en": {
-      "title": "Full-Stack Web Applications",
-      "desc": "Modern, reactive interfaces and performant frontend architectures with Next.js, React, and TypeScript."
+      "title": "AI Agents & LLM Workflows",
+      "desc": "Production agents with async jobs, retrieval, verification, and human approval."
     },
     "vi": {
-      "title": "Ứng dụng Web Full-Stack",
-      "desc": "Xây dựng giao diện web hiện đại, phản hồi mượt mà và kiến trúc frontend hiệu năng cao với Next.js, React và TypeScript."
-    }
-  },
-  {
-    "icon": "⚙️",
-    "tags": [
-      "Java (Spring Boot)",
-      "Python (Frappe)",
-      "Node.js",
-      "PostgreSQL",
-      "Redis"
-    ],
-    "en": {
-      "title": "Scalable Backend Systems",
-      "desc": "RESTful APIs, authentication workflows, clean architecture, and real-time communications."
-    },
-    "vi": {
-      "title": "Hệ thống Backend mở rộng",
-      "desc": "Thiết kế RESTful API chuẩn mực, kiến trúc Clean Architecture, luồng xác thực bảo mật và truyền thông realtime."
-    }
-  },
-  {
-    "icon": "📱",
-    "tags": [
-      "Capacitor",
-      "React",
-      "Mobile First"
-    ],
-    "en": {
-      "title": "Cross-Platform Mobile Apps",
-      "desc": "Hybrid applications packaged for responsive and high-performance mobile deployment."
-    },
-    "vi": {
-      "title": "Ứng dụng Di động Đa nền tảng",
-      "desc": "Phát triển và đóng gói ứng dụng di động hybrid tiện lợi, tối ưu trải nghiệm trên mọi thiết bị."
+      "title": "AI Agent & quy trình LLM",
+      "desc": "Agent chạy thực tế với job bất đồng bộ, truy xuất, kiểm chứng và bước duyệt của con người."
     }
   },
   {
@@ -61,28 +27,79 @@
     ],
     "en": {
       "title": "GIS & Digital Transformation",
-      "desc": "Interactive spatial data platforms (2D/3D maps) and enterprise process automation."
+      "desc": "Interactive 2D/3D spatial data platforms and enterprise workflow automation."
     },
     "vi": {
-      "title": "GIS & Chuyển đổi số doanh nghiệp",
-      "desc": "Nền tảng quản lý dữ liệu không gian tương tác bản đồ 2D/3D và số hóa tự động hóa quy trình nghiệp vụ."
+      "title": "GIS & Chuyển đổi số",
+      "desc": "Nền tảng dữ liệu không gian tương tác 2D/3D và tự động hóa quy trình doanh nghiệp."
     }
   },
   {
-    "icon": "🤖",
+    "icon": "🌐",
     "tags": [
-      "Agentic AI",
-      "LLM",
-      "Python",
-      "RAG-style retrieval"
+      "Next.js",
+      "TypeScript",
+      "React",
+      "Tailwind CSS"
     ],
     "en": {
-      "title": "AI Agents & LLM Workflows",
-      "desc": "Production agents with async jobs, code-side retrieval and verification, and human approval — built for government workflows."
+      "title": "Full-Stack Web Applications",
+      "desc": "Responsive web applications built with Next.js, React, and TypeScript."
     },
     "vi": {
-      "title": "AI Agent & quy trình LLM",
-      "desc": "Agent chạy thực tế với job bất đồng bộ, truy xuất và kiểm chứng bằng code, có bước duyệt của con người — xây dựng cho quy trình cơ quan nhà nước."
+      "title": "Ứng dụng Web Full-Stack",
+      "desc": "Ứng dụng web phản hồi mượt, xây dựng bằng Next.js, React và TypeScript."
+    }
+  },
+  {
+    "icon": "⚙️",
+    "tags": [
+      "Java (Spring Boot)",
+      "Python (Frappe)",
+      "Node.js",
+      "PostgreSQL",
+      "Redis"
+    ],
+    "en": {
+      "title": "APIs & Backend Services",
+      "desc": "REST APIs, authentication, and real-time communication with Spring Boot, Frappe, and Node.js."
+    },
+    "vi": {
+      "title": "API & Dịch vụ Backend",
+      "desc": "REST API, xác thực và truyền thông thời gian thực với Spring Boot, Frappe và Node.js."
+    }
+  },
+  {
+    "icon": "📱",
+    "tags": [
+      "Capacitor",
+      "React",
+      "Mobile First"
+    ],
+    "en": {
+      "title": "Hybrid Mobile Applications",
+      "desc": "Mobile apps packaged with Capacitor and built on a shared web codebase."
+    },
+    "vi": {
+      "title": "Ứng dụng Di động Hybrid",
+      "desc": "Ứng dụng di động đóng gói bằng Capacitor, dùng chung mã nguồn với web."
+    }
+  },
+  {
+    "icon": "🚀",
+    "tags": [
+      "Docker",
+      "Linux",
+      "Nginx",
+      "GitHub Actions"
+    ],
+    "en": {
+      "title": "DevOps & Deployment",
+      "desc": "Packaging and deploying apps to Linux servers with Docker Compose, Nginx reverse proxy, SSL, and CI/CD pipelines."
+    },
+    "vi": {
+      "title": "DevOps & Triển khai",
+      "desc": "Đóng gói và triển khai ứng dụng lên Linux Server với Docker Compose, Nginx reverse proxy, SSL và quy trình CI/CD."
     }
   }
 ]
