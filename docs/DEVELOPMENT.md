@@ -24,7 +24,7 @@ Toàn bộ nội dung nằm trong `data/` (không có database, không cần adm
 
 Thêm dự án mới: tạo `data/projects/<slug>/project.json`, bỏ ảnh vào `public/project-images/<slug>/`, rồi thêm một dòng vào `lib/portfolio/projectSources.ts`.
 
-Nút **Tải CV** trỏ tới `/cv.pdf`: đặt file CV vào `public/cv.pdf`.
+Nút **Tải CV** trỏ tới `cv` trong `data/personal/personal.json` (hiện là `/Tran-Van-Huy_Software-Developer_CV.pdf`): đặt file CV tương ứng vào `public/`.
 
 Form liên hệ dùng EmailJS (gửi từ trình duyệt). Tạo `.env.local`:
 
