@@ -5,7 +5,7 @@
       "label": "DUT GPA"
     },
     "vi": {
-      "label": "GPA Bách Khoa"
+      "label": "GPA DUT"
     }
   },
   {
@@ -18,7 +18,7 @@
     }
   },
   {
-    "value": "6+",
+    "value": "8+",
     "en": {
       "label": "Key Projects"
     },

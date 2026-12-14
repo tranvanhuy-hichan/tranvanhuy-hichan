@@ -1,6 +1,7 @@
 'use client';
 import { useEffect } from 'react';
 import HeroSection from '../sections/HeroSection';
+import StatsSection from '../sections/StatsSection';
 import AboutSection from '../sections/AboutSection';
 import SolutionsSection from '../sections/SolutionsSection';
 import ExperienceSection from '../sections/ExperienceSection';
@@ -30,6 +31,7 @@ export default function HomeClient() {
     <div className="relative min-h-screen overflow-x-hidden w-full">
       <main className="overflow-x-hidden w-full min-w-0">
         <HeroSection />
+        <StatsSection />
         <AboutSection />
         <SolutionsSection />
         <ExperienceSection />

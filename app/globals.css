@@ -97,10 +97,27 @@ html.dark {
     box-shadow: var(--pf-shadow);
     transition: border-color 0.15s ease, box-shadow 0.15s ease;
   }
+  .pf-card-hover {
+    position: relative;
+    transition: border-color 0.15s ease, box-shadow 0.25s ease, transform 0.25s ease;
+  }
   .pf-card-hover:hover {
     border-color: var(--pf-line-strong);
     box-shadow: var(--pf-shadow-lg);
+    transform: translateY(-3px);
   }
+  /* vệt sáng theo con trỏ (vị trí do useSpotlight ghi vào --mx/--my) */
+  .pf-card-hover::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.25s ease;
+    background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), rgba(14, 165, 233, 0.16), transparent 70%);
+  }
+  .pf-card-hover:hover::after { opacity: 1; }
   .pf-inset {
     background: var(--pf-surface-2);
     border: 1px solid var(--pf-line);
@@ -344,6 +361,50 @@ html.dark {
   }
 
   .pf-timeline { border-left: 3px dashed var(--pf-line); }
+  .pf-gradient-text {
+    background: linear-gradient(100deg, #0ea5e9, #10b981 45%, #6366f1 90%);
+    background-size: 220% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: pfGradientShift 6s ease-in-out infinite alternate;
+  }
+  .pf-shine { position: relative; overflow: hidden; }
+  .pf-shine::before {
+    content: '';
+    position: absolute;
+    inset: 0 auto 0 -60%;
+    width: 40%;
+    transform: skewX(-20deg);
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+    animation: pfShine 3.6s ease-in-out infinite;
+  }
+  .pf-floater {
+    position: absolute;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.35rem 0.7rem;
+    border-radius: 999px;
+    background: #222;
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 600;
+    box-shadow: var(--pf-shadow-lg);
+    animation: pfBob 5s ease-in-out infinite;
+  }
+  .pf-ping { animation: pfPing 1.8s ease-out infinite; }
+  .pf-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    z-index: 100;
+    transform-origin: 0 50%;
+    transform: scaleX(0);
+    background: linear-gradient(90deg, #0ea5e9, #10b981, #6366f1);
+    pointer-events: none;
+  }
 
   .project-img-wrapper img {
     width: 100%;
@@ -389,8 +450,21 @@ html.dark {
   transition: width 0.05s linear;
 }
 
+@keyframes pfGradientShift { to { background-position: 100% 50%; } }
+@keyframes pfShine { 0%, 55% { left: -60%; } 100% { left: 130%; } }
+@keyframes pfBob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+@keyframes pfPing { 0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.6); } 100% { box-shadow: 0 0 0 8px rgba(16, 185, 129, 0); } }
+@keyframes pfAurora { 0%, 100% { transform: translate(0, 0) scale(1); } 50% { transform: translate(40px, 30px) scale(1.15); } }
+.pf-aurora { animation: pfAurora 14s ease-in-out infinite; }
+.pf-aurora-2 { animation-duration: 18s; animation-direction: reverse; }
+.pf-aurora-3 { animation-duration: 22s; }
+/* đường timeline "vẽ" xuống khi hiện; chấm mốc đầu nhấp nháy */
+.pf-timeline .fade-up { transition-duration: 0.8s; }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .pf-aurora, .pf-gradient-text, .pf-shine::before, .pf-floater, .pf-ping { animation: none; }
+  .pf-card-hover:hover { transform: none; }
   .fade-up, .fade-left, .fade-right { opacity: 1; transform: none; transition: none; }
   .pf-float, .pf-float-2, .animate-bounce-slow, .animate-scan { animation: none; }
 }

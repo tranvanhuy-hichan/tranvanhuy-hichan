@@ -13,6 +13,13 @@ const DEFAULT_TAGLINES = [
   'Java Spring Boot & Next.js',
 ];
 
+const FLOATERS = [
+  { label: 'Spring Boot', icon: 'springboot', color: '6DB33F', pos: 'top-2 -left-2 lg:-left-6', delay: '0s' },
+  { label: 'Next.js', icon: 'nextdotjs', color: 'ffffff', pos: 'top-16 -right-2', delay: '-1.5s' },
+  { label: 'AI Agents', icon: 'probot', color: '10A37F', pos: 'bottom-16 -left-4 lg:-left-10', delay: '-3s' },
+  { label: 'PostgreSQL', icon: 'postgresql', color: '6F9BEF', pos: 'bottom-2 right-4', delay: '-4.5s' },
+];
+
 export default function HeroSection() {
   const store = usePortfolio();
   const sound = useSoundEffects();
@@ -79,8 +86,9 @@ export default function HeroSection() {
   return (
     <section id="hero" className="relative min-h-[85vh] flex flex-col justify-center pt-12 sm:pt-16 pb-16 px-4 sm:px-6 overflow-hidden">
       <div className="absolute inset-0 pointer-events-none pf-dots opacity-60" />
-      <div className="absolute -top-24 -left-24 w-80 h-80 rounded-full bg-brand-200/50 blur-3xl pointer-events-none" />
-      <div className="absolute bottom-0 right-0 w-96 h-96 rounded-full bg-brand-300/30 blur-3xl pointer-events-none" />
+      <div className="pf-aurora pf-aurora-1 absolute -top-24 -left-24 w-80 h-80 rounded-full bg-brand-200/60 blur-3xl pointer-events-none" />
+      <div className="pf-aurora pf-aurora-2 absolute bottom-0 right-0 w-96 h-96 rounded-full bg-brand-300/40 blur-3xl pointer-events-none" />
+      <div className="pf-aurora pf-aurora-3 absolute top-1/3 left-1/2 w-72 h-72 rounded-full bg-emerald-300/20 blur-3xl pointer-events-none" />
 
 
       <div className="relative z-10 w-full max-w-[var(--page-max)] mx-auto min-w-0">
@@ -98,7 +106,7 @@ export default function HeroSection() {
             <h1 className="pf-heading text-4xl sm:text-6xl lg:text-7xl break-words">
               {isVi ? 'Hi, Mình là 1' : "Hi, I'm a"}
               <br />
-              <span className="text-brand-500">{roleWord}</span>
+              <span className="pf-gradient-text">{roleWord}</span>
             </h1>
             <p className="mt-3 text-xl sm:text-2xl font-black pf-title">{personal.name}</p>
 
@@ -114,7 +122,7 @@ export default function HeroSection() {
               <a
                 href="#projects"
                 onClick={(e) => { e.preventDefault(); scrollTo('#projects'); }}
-                className="pf-btn"
+                className="pf-btn pf-shine"
                 id="hero-view-projects"
               >
                 <IconFolder className="w-4 h-4 shrink-0" />
@@ -141,15 +149,24 @@ export default function HeroSection() {
           </div>
 
           <div className="lg:col-span-5 fade-right w-full min-w-0 flex justify-center lg:justify-end">
-            {personal.avatar ? (
-              <div className="relative max-w-xs sm:max-w-sm w-full -rotate-2">
-                <div className="absolute inset-0 translate-x-3 translate-y-3 rounded-[2rem] bg-brand-300" />
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={withBase(personal.avatar)} alt={personal.name} className="relative w-full h-auto object-cover aspect-square rounded-[2rem] border-4 border-white shadow-xl" />
-              </div>
-            ) : (
-              <HeroIllustration className="w-full max-w-sm sm:max-w-md lg:max-w-none h-auto" />
-            )}
+            <div className="relative w-full max-w-xs sm:max-w-sm lg:max-w-none flex justify-center lg:justify-end">
+              {personal.avatar ? (
+                <div className="relative w-full max-w-xs sm:max-w-sm -rotate-2 pf-float">
+                  <div className="absolute inset-0 translate-x-3 translate-y-3 rounded-[2rem] bg-brand-300" />
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={withBase(personal.avatar)} alt={personal.name} className="relative w-full h-auto object-cover aspect-square rounded-[2rem] border-4 border-white shadow-xl" />
+                </div>
+              ) : (
+                <HeroIllustration className="w-full max-w-sm sm:max-w-md lg:max-w-none h-auto" />
+              )}
+              {FLOATERS.map((f) => (
+                <span key={f.label} className={`pf-floater hidden sm:inline-flex ${f.pos}`} style={{ animationDelay: f.delay }}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={`https://cdn.simpleicons.org/${f.icon}/${f.color}`} alt="" className="w-4 h-4" />
+                  {f.label}
+                </span>
+              ))}
+            </div>
           </div>
         </div>
       </div>

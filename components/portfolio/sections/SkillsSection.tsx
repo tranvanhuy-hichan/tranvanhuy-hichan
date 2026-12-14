@@ -3,7 +3,7 @@ import SectionTitle from '../ui/SectionTitle';
 import { usePortfolio } from '@/lib/portfolio/store';
 
 /** Cùng danh sách và kiểu hiển thị với phần Tech Stack trong README: một hàng huy hiệu tối, logo + tên. */
-const STACK: { name: string; icon: string; color: string }[] = [
+export const STACK: { name: string; icon: string; color: string }[] = [
   { name: 'Java', icon: 'openjdk', color: 'ffffff' },
   { name: 'TypeScript', icon: 'typescript', color: '3178C6' },
   { name: 'Python', icon: 'python', color: '3776AB' },
