@@ -77,16 +77,16 @@ export default function HeroSection() {
   const social = 'pf-icon-btn';
 
   return (
-    <section id="hero" className="relative min-h-[85vh] flex flex-col justify-center pt-12 sm:pt-16 pb-16 px-4 sm:px-6 overflow-hidden">
+    <section id="hero" className="relative min-h-[85vh] flex flex-col justify-center pt-4 sm:pt-16 pb-10 sm:pb-16 px-4 sm:px-6 overflow-hidden">
       <div className="absolute inset-0 pointer-events-none pf-dots opacity-60" />
 
 
       <div className="relative z-10 w-full max-w-6xl mx-auto min-w-0">
-        <div className="grid lg:grid-cols-12 gap-10 lg:gap-8 items-center min-w-0 w-full">
+        <div className="grid lg:grid-cols-12 gap-4 sm:gap-10 lg:gap-8 items-center min-w-0 w-full">
           <div className="lg:col-span-7 flex flex-col items-center lg:items-start text-center lg:text-left fade-left min-w-0">
-            <div className="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 mb-5">
-              <span className="pf-pill pf-pill-mint text-sm px-4 py-1.5">Software Developer</span>
-              <span className="pf-pill pf-pill-sun text-sm px-4 py-1.5">Nhận dự án</span>
+            <div className="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 mb-3 sm:mb-5">
+              <span className="pf-pill pf-pill-mint text-sm px-4 py-1.5 !hidden sm:!inline-flex">Software Developer</span>
+              <span className="pf-pill pf-pill-sun text-sm px-4 py-1.5 !hidden sm:!inline-flex">Nhận dự án</span>
               <span className="pf-pill pf-pill-sky text-xs px-3 py-1.5">
                 <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0" />
                 <span className="whitespace-normal text-left">{personal.statusTag || personal.availability}</span>
@@ -106,9 +106,9 @@ export default function HeroSection() {
               <span className="w-0.5 h-4 bg-brand-500 animate-pulse inline-block shrink-0" />
             </div>
 
-            <p className="mt-5 pf-soft text-base sm:text-lg font-semibold leading-relaxed max-w-xl break-words">{statement}</p>
+            <p className="mt-4 sm:mt-5 pf-soft text-base sm:text-lg font-semibold leading-relaxed max-w-xl break-words">{statement}</p>
 
-            <div className="btn-row mt-7 justify-center lg:justify-start max-w-sm sm:max-w-none">
+            <div className="btn-row mt-5 sm:mt-7 justify-center lg:justify-start max-w-sm sm:max-w-none">
               <a
                 href="#projects"
                 onClick={(e) => { e.preventDefault(); scrollTo('#projects'); }}
@@ -124,7 +124,7 @@ export default function HeroSection() {
               </a>
             </div>
 
-            <div className="flex items-center justify-center lg:justify-start gap-2.5 w-full mt-6">
+            <div className="flex items-center justify-center lg:justify-start gap-2.5 w-full mt-4 sm:mt-6">
               {Object.entries(personal.socials || {}).map(([platform, url]) => (
                 <a key={platform} href={url as string} target="_blank" rel="noopener" className={social} aria-label={platform}>
                   {platform === 'github' && <IconGithub className="w-4 h-4 fill-current" />}
@@ -138,7 +138,7 @@ export default function HeroSection() {
             </div>
           </div>
 
-          <div className="lg:col-span-5 fade-right w-full min-w-0 flex justify-center lg:justify-end">
+          <div className="order-first lg:order-none lg:col-span-5 fade-right w-full min-w-0 flex justify-center lg:justify-end">
             <div className="relative w-full max-w-xs sm:max-w-sm lg:max-w-none flex justify-center lg:justify-end">
               {personal.avatar ? (
                 <div className="relative w-full max-w-xs sm:max-w-sm pf-float">
@@ -147,7 +147,7 @@ export default function HeroSection() {
                   <img src={withBase(personal.avatar)} alt={personal.name} className="relative w-full h-auto object-cover aspect-square rounded-[2rem] border-4 border-white shadow-xl" />
                 </div>
               ) : (
-                <HeroIllustration className="w-full max-w-sm sm:max-w-md lg:max-w-none h-auto" />
+                <HeroIllustration className="w-full max-w-[240px] sm:max-w-md lg:max-w-none h-auto" />
               )}
             </div>
           </div>
