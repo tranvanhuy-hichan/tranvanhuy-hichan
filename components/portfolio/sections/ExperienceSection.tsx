@@ -18,12 +18,12 @@ export default function ExperienceSection() {
           {store.experiences.map((exp: any, i: number) => (
             <div key={exp.id} className="relative fade-up">
               <div
-                className={`absolute -left-[31px] sm:-left-[57px] top-7 w-5 h-5 sm:w-6 sm:h-6 rounded-full border-4 border-[var(--pf-bg)] ${
+                className={`absolute -left-[31px] sm:-left-[57px] top-5 sm:top-7 w-5 h-5 sm:w-6 sm:h-6 rounded-full border-4 border-[var(--pf-bg)] ${
                   i === 0 ? 'bg-brand-500 ring-4 ring-brand-500/25' : 'bg-brand-300'
                 }`}
               />
 
-              <div className="pf-card pf-card-hover p-5 sm:p-7">
+              <div className="pf-card pf-card-hover p-4 sm:p-7">
                 <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-2 sm:gap-3 mb-4 pb-4 border-b pf-bd">
                   <div className="space-y-1 min-w-0">
                     <h3 className="text-lg sm:text-xl font-black pf-title leading-snug break-words">{exp.position}</h3>

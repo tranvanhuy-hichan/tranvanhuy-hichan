@@ -556,3 +556,11 @@ body .rounded-xl { border-radius: 6px; }
 body .font-black { font-weight: 700; }
 body .font-extrabold { font-weight: 600; }
 body .hover\:-translate-y-1:hover, body .hover\:-translate-y-0\.5:hover { transform: none; }
+
+/* Mobile: khối màu lớn (.m-band) tràn hết chiều ngang. */
+@media (max-width: 639px) {
+  body .m-band { margin-inline: -1rem; border-radius: 0; box-shadow: none; }
+  /* Ô thông tin liên hệ thành dòng phẳng */
+  body .m-rows .pf-inset { background: transparent; border-width: 0 0 1px; border-radius: 0; padding: 0.5rem 0; }
+  body .m-plain { background: transparent; border: 0; padding: 0; }
+}

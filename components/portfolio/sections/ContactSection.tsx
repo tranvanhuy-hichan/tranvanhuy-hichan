@@ -30,7 +30,7 @@ export default function ContactSection() {
   }, [submitStatus]);
 
   const socialCard =
-    'pf-card pf-card-hover !rounded-3xl p-4 flex flex-col items-center justify-center gap-2 text-center text-sm font-black pf-title';
+    'pf-card pf-card-hover !rounded-3xl px-1 py-3 sm:p-4 flex flex-col items-center justify-center gap-1.5 sm:gap-2 text-center text-xs sm:text-sm font-black pf-title';
   const infoLabel = 'text-[11px] uppercase tracking-wider font-black pf-mute';
 
   return (
@@ -43,55 +43,51 @@ export default function ContactSection() {
         />
 
         {/* Social cards */}
-        <div className="mb-8 sm:mb-10 fade-up">
-          <h3 className="text-xl sm:text-2xl font-black pf-title mb-4">
+        <div className="mb-4 sm:mb-10 fade-up">
+          <h3 className="text-xl sm:text-2xl font-black pf-title mb-3 sm:mb-4">
             {isVi ? 'Kết nối với mình qua' : 'Connect with me via'}
           </h3>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4">
+          <div className="grid grid-cols-4 gap-2 sm:gap-4">
             {p.socials?.linkedin && (
               <a href={p.socials.linkedin} target="_blank" rel="noopener" className={socialCard}>
-                <span className="w-12 h-12 rounded-2xl bg-[#d9f1ff] text-[#0a66c2] flex items-center justify-center"><IconLinkedin className="w-6 h-6" /></span>
+                <span className="w-10 h-10 sm:w-12 sm:h-12 rounded-2xl bg-[#d9f1ff] text-[#0a66c2] flex items-center justify-center"><IconLinkedin className="w-6 h-6" /></span>
                 LinkedIn
               </a>
             )}
             {p.socials?.github && (
               <a href={p.socials.github} target="_blank" rel="noopener" className={socialCard}>
-                <span className="w-12 h-12 rounded-2xl bg-[#e8ecf4] text-[#14213d] flex items-center justify-center"><IconGithub className="w-6 h-6" /></span>
+                <span className="w-10 h-10 sm:w-12 sm:h-12 rounded-2xl bg-[#e8ecf4] text-[#14213d] flex items-center justify-center"><IconGithub className="w-6 h-6" /></span>
                 GitHub
               </a>
             )}
             {p.socials?.facebook && (
               <a href={p.socials.facebook} target="_blank" rel="noopener" className={socialCard}>
-                <span className="w-12 h-12 rounded-2xl bg-[#d9f1ff] text-[#1877f2] flex items-center justify-center"><IconFacebook className="w-6 h-6" /></span>
+                <span className="w-10 h-10 sm:w-12 sm:h-12 rounded-2xl bg-[#d9f1ff] text-[#1877f2] flex items-center justify-center"><IconFacebook className="w-6 h-6" /></span>
                 Facebook
               </a>
             )}
             <a href={`mailto:${p.email}`} className={socialCard}>
-              <span className="w-12 h-12 rounded-2xl bg-[#ffd6e2] text-[#9f1d48] flex items-center justify-center"><IconMail className="w-6 h-6" /></span>
+              <span className="w-10 h-10 sm:w-12 sm:h-12 rounded-2xl bg-[#ffd6e2] text-[#9f1d48] flex items-center justify-center"><IconMail className="w-6 h-6" /></span>
               Email
             </a>
-            <button type="button" onClick={() => setShowQrModal(true)} className={`${socialCard} cursor-pointer`} title={isVi ? 'Quét mã QR Portfolio' : 'Scan QR Portfolio'}>
-              <span className="w-12 h-12 rounded-2xl bg-[#c8f5e5] text-[#0b6b4f] flex items-center justify-center"><IconQrCode className="w-6 h-6" /></span>
-              {isVi ? 'Mã QR Portfolio' : 'QR Portfolio'}
-            </button>
           </div>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-stretch">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-stretch">
           {/* Left column */}
-          <div className="lg:col-span-5 flex flex-col justify-between pf-card p-6 sm:p-8 fade-left">
+          <div className="lg:col-span-5 flex flex-col justify-between pf-card p-4 sm:p-8 fade-left">
             <div>
-              <span className="pf-pill pf-pill-mint -rotate-2 mb-3">{isVi ? 'Kết nối chuyên môn' : 'Tech Networking'}</span>
+              <span className="pf-pill pf-pill-mint mb-3">{isVi ? 'Kết nối chuyên môn' : 'Tech Networking'}</span>
               <h3 className="text-xl sm:text-2xl font-black pf-title leading-snug">
                 {isVi ? 'Liên hệ & Trao đổi Công nghệ' : "Let's Connect & Collaborate"}
               </h3>
-              <p className="text-sm pf-soft font-semibold leading-relaxed mt-2 mb-5">
+              <p className="text-sm pf-soft font-semibold leading-relaxed mt-2 mb-5 hidden sm:block">
                 {isVi
                   ? 'Tôi luôn cởi mở kết nối với các lập trình viên, chia sẻ chuyên môn kỹ thuật hoặc trao đổi về các dự án phần mềm & giải pháp AI.'
                   : 'Always open to connecting with fellow engineers, sharing technical insights, or discussing impactful software and AI solutions.'}
               </p>
 
-              <div className="space-y-3 mb-5">
+              <div className="m-rows mt-3 sm:mt-0 mb-4 sm:mb-5 sm:space-y-3">
                 <div className="pf-inset p-3.5 flex items-center justify-between gap-2">
                   <div className="min-w-0">
                     <p className={infoLabel}>Email</p>
@@ -131,7 +127,7 @@ export default function ContactSection() {
                 <button
                   type="button"
                   onClick={() => setShowQrModal(true)}
-                  className="w-full text-left pf-inset p-3.5 hover:border-[#0ea5e9] transition-colors cursor-pointer flex items-center justify-between gap-3"
+                  className="w-full text-left pf-inset p-3.5 hover:border-[#0ea5e9] transition-colors cursor-pointer hidden sm:flex items-center justify-between gap-3"
                 >
                   <div className="flex items-center gap-3 min-w-0">
                     <span className="w-10 h-10 rounded-2xl bg-[var(--pf-brand-soft)] pf-brand flex items-center justify-center shrink-0">
@@ -154,10 +150,10 @@ export default function ContactSection() {
           </div>
 
           {/* Right column: form */}
-          <div className="lg:col-span-7 pf-card p-6 sm:p-8 fade-right flex flex-col h-full">
-            <div className="mb-5">
+          <div className="lg:col-span-7 pf-card p-4 sm:p-8 fade-right flex flex-col h-full">
+            <div className="mb-3 sm:mb-5">
               <h3 className="text-xl sm:text-2xl font-black pf-title">{store.ui.sendMessageTitle || 'Send a Direct Message'}</h3>
-              <p className="text-sm pf-soft font-semibold mt-1">
+              <p className="text-sm pf-soft font-semibold mt-1 hidden sm:block">
                 {isVi ? 'Điền thông tin bên dưới để gửi tin nhắn trực tiếp đến email của tôi.' : 'Fill in the details below to deliver a message straight to my inbox.'}
               </p>
             </div>
@@ -168,10 +164,10 @@ export default function ContactSection() {
                 sound.playClick();
                 originalSubmit();
               }}
-              className="space-y-4 flex flex-col flex-1 justify-between"
+              className="space-y-3 sm:space-y-4 flex flex-col flex-1 justify-between"
             >
-              <div className="space-y-4 flex flex-col flex-1">
-                <div className="grid sm:grid-cols-2 gap-4">
+              <div className="space-y-3 sm:space-y-4 flex flex-col flex-1">
+                <div className="grid sm:grid-cols-2 gap-3 sm:gap-4">
                   <div className="space-y-1.5">
                     <label htmlFor="name" className="text-xs font-black pf-soft">{store.ui.formName || 'Full Name'}</label>
                     <input
@@ -216,20 +212,20 @@ export default function ContactSection() {
                   {errors.subject && <p className="text-xs text-red-500 font-bold">{errors.subject}</p>}
                 </div>
 
-                <div className="space-y-1.5 flex flex-col flex-1 min-h-[140px]">
+                <div className="space-y-1.5 flex flex-col flex-1 sm:min-h-[140px]">
                   <label htmlFor="message" className="text-xs font-black pf-soft">{store.ui.formMessage || 'Message Content'}</label>
                   <textarea
                     value={form.message}
                     onChange={(e) => setField('message', e.target.value)}
                     id="message"
                     placeholder="Hi Huy, we are impressed with your profile and would like to discuss..."
-                    className={`pf-input flex-1 min-h-[130px] resize-none ${errors.message ? 'has-error' : ''}`}
+                    className={`pf-input flex-1 min-h-[96px] sm:min-h-[130px] resize-none ${errors.message ? 'has-error' : ''}`}
                   ></textarea>
                   {errors.message && <p className="text-xs text-red-500 font-bold">{errors.message}</p>}
                 </div>
               </div>
 
-              <div className="flex flex-col sm:flex-row items-center justify-between gap-3 pt-2">
+              <div className="flex flex-col sm:flex-row items-center justify-between gap-2 sm:gap-3 sm:pt-2">
                 <div className="text-sm font-bold w-full sm:w-auto">
                   {submitStatus === 'success' && (
                     <span className="text-emerald-600 flex items-center gap-1.5">{store.ui.formSuccess || '✓ Message sent successfully! Thank you.'}</span>

@@ -53,9 +53,9 @@ export default function ProjectDetail({ slug }: { slug: string }) {
         <main className="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
           <div className="mb-8 sm:mb-10">
             <div className="flex flex-wrap items-center gap-2 mb-4">
-              <span className="pf-pill pf-pill-sky uppercase -rotate-2">{project.category}</span>
-              {project.time && <span className="pf-pill pf-pill-mint rotate-1">{project.time}</span>}
-              {project.rankingBadge && <span className="pf-pill pf-pill-sun -rotate-1">{project.rankingBadge}</span>}
+              <span className="pf-pill pf-pill-sky uppercase">{project.category}</span>
+              {project.time && <span className="pf-pill pf-pill-mint">{project.time}</span>}
+              {project.rankingBadge && <span className="pf-pill pf-pill-sun">{project.rankingBadge}</span>}
             </div>
             <h1 className="pf-heading text-3xl sm:text-5xl mb-4">{project.title}</h1>
             <p className="text-base sm:text-lg pf-soft font-semibold leading-relaxed max-w-3xl">{project.description}</p>

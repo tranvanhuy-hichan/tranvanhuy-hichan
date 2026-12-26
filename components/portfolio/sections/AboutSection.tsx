@@ -22,14 +22,14 @@ export default function AboutSection() {
   return (
     <section id="about" className="relative py-12 sm:py-20 px-4 sm:px-6">
       <div className="max-w-[var(--page-max)] mx-auto">
-        <div className="relative overflow-hidden rounded-[2rem] sm:rounded-[2.5rem] bg-gradient-to-br from-brand-500 to-brand-700 text-white p-6 sm:p-12 shadow-2xl shadow-brand-600/30 fade-up">
+        <div className="m-band relative overflow-hidden rounded-[2rem] sm:rounded-[2.5rem] bg-gradient-to-br from-brand-500 to-brand-700 text-white p-6 sm:p-12 shadow-2xl shadow-brand-600/30 fade-up">
           <Cloud className="w-40 sm:w-64 -top-2 -left-6" />
           <Cloud className="w-32 sm:w-52 top-1/3 -right-8" />
           <Cloud className="w-44 sm:w-72 -bottom-4 left-1/3" />
 
           <div className="relative grid lg:grid-cols-12 gap-8 lg:gap-10">
             <div className="lg:col-span-7">
-              <span className="inline-flex px-3 py-1 rounded-full bg-white/20 text-xs font-black uppercase tracking-wider mb-3 -rotate-2">
+              <span className="inline-flex px-3 py-1 rounded-full bg-white/20 text-xs font-black uppercase tracking-wider mb-3">
                 {store.ui.aboutSubtitle || (isVi ? 'Giới thiệu' : 'About')}
               </span>
               <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight mb-5">
@@ -46,7 +46,7 @@ export default function AboutSection() {
 
             <div className="lg:col-span-5 flex flex-col gap-4">
               {facts.length > 0 && (
-                <div className="rounded-3xl bg-white text-ink p-5 shadow-xl rotate-1">
+                <div className="rounded-3xl bg-white text-ink p-5 shadow-xl">
                   <ul className="space-y-3">
                     {facts.map((f, i) => (
                       <li key={f.label} className="flex flex-wrap items-center justify-between gap-2">
@@ -58,7 +58,7 @@ export default function AboutSection() {
                 </div>
               )}
               {p.objective && (
-                <div className="rounded-3xl bg-navy-900 text-white p-5 shadow-xl -rotate-1">
+                <div className="rounded-3xl bg-navy-900 text-white p-5 shadow-xl">
                   <span className="pf-pill bg-[#ffe9a8] text-[#6b4700] mb-2">{store.ui.objectiveLabel || (isVi ? 'Mục tiêu nghề nghiệp' : 'Career Objective')}</span>
                   <p className="text-sm sm:text-base font-bold leading-relaxed">{p.objective}</p>
                 </div>

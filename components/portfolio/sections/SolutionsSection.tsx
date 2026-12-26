@@ -4,10 +4,10 @@ import { usePortfolio } from '@/lib/portfolio/store';
 
 // Tilted "sticker" cards in rotating accent colours
 const STICKERS = [
-  { bg: 'bg-brand-100', rot: '-rotate-2', pill: 'pf-pill-sky' },
-  { bg: 'bg-[#d8f7ea]', rot: 'rotate-1', pill: 'pf-pill-mint' },
-  { bg: 'bg-[#fff1c4]', rot: '-rotate-1', pill: 'pf-pill-sun' },
-  { bg: 'bg-[#ffe1ea]', rot: 'rotate-2', pill: 'pf-pill-pink' },
+  { bg: 'bg-brand-100', rot: '', pill: 'pf-pill-sky' },
+  { bg: 'bg-[#d8f7ea]', rot: '', pill: 'pf-pill-mint' },
+  { bg: 'bg-[#fff1c4]', rot: '', pill: 'pf-pill-sun' },
+  { bg: 'bg-[#ffe1ea]', rot: '', pill: 'pf-pill-pink' },
 ];
 
 export default function SolutionsSection() {

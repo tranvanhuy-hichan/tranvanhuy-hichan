@@ -45,12 +45,12 @@ export default function ProjectsSection() {
           description={store.ui.projectsDesc || 'Architecture-driven full-stack systems, enterprise workflows, and AI solutions'}
         />
 
-        <div className="flex flex-wrap justify-start gap-2 mb-8 fade-up">
+        <div className="flex justify-start gap-2 overflow-x-auto no-scrollbar -mx-4 px-4 mb-8 sm:flex-wrap sm:overflow-visible sm:mx-0 sm:px-0 fade-up">
           {filters.map((f) => (
             <button
               key={f.value}
               id={`project-filter-${f.value}`}
-              className={`pf-tab ${store.projectFilter === f.value ? 'is-active' : ''}`}
+              className={`pf-tab shrink-0 whitespace-nowrap ${store.projectFilter === f.value ? 'is-active' : ''}`}
               onClick={() => store.setProjectFilter(f.value)}
             >
               <span>{f.label}</span>

@@ -45,7 +45,7 @@ export default function ProjectCard({ project, onZoomImage }: { project: any; on
         )}
 
         {(project.rankingBadge || project.featured) && (
-          <span className="absolute top-3 right-3 pf-pill pf-pill-sun rotate-2 shadow-md z-10 !bg-[#ffe9a8] !text-[#6b4700]">
+          <span className="absolute top-3 right-3 pf-pill pf-pill-sun shadow-md z-10 !bg-[#ffe9a8] !text-[#6b4700]">
             {project.rankingBadge || (isVi ? 'Dự án Nổi bật' : 'Featured Project')}
           </span>
         )}
