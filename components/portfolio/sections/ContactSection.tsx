@@ -70,10 +70,6 @@ export default function ContactSection() {
               <span className="w-12 h-12 rounded-2xl bg-[#ffd6e2] text-[#9f1d48] flex items-center justify-center"><IconMail className="w-6 h-6" /></span>
               Email
             </a>
-            <button type="button" onClick={() => setShowQrModal(true)} className={`${socialCard} cursor-pointer`} title={isVi ? 'Quét mã QR Portfolio' : 'Scan QR Portfolio'}>
-              <span className="w-12 h-12 rounded-2xl bg-[#c8f5e5] text-[#0b6b4f] flex items-center justify-center"><IconQrCode className="w-6 h-6" /></span>
-              {isVi ? 'Mã QR Portfolio' : 'QR Portfolio'}
-            </button>
           </div>
         </div>
 
