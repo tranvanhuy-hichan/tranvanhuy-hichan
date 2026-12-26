@@ -18,7 +18,7 @@ export default function EducationSection() {
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-6">
           {store.education.map((edu: any) => (
-            <div key={edu.id} className="lg:col-span-8 pf-card pf-card-hover m-flat p-5 sm:p-7 fade-up grid grid-cols-[3.5rem_1fr] sm:flex sm:flex-row items-start gap-x-3 gap-y-2 sm:gap-6">
+            <div key={edu.id} className="lg:col-span-8 pf-card pf-card-hover p-4 sm:p-7 fade-up grid grid-cols-[3.5rem_1fr] sm:flex sm:flex-row items-start gap-x-3 gap-y-2 sm:gap-6">
               <div className="contents sm:flex sm:flex-col sm:items-start sm:justify-between sm:min-w-[150px] sm:gap-3 sm:shrink-0">
                 <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl shrink-0 overflow-hidden bg-white border border-black/5">
                   {edu.logo ? (
@@ -54,7 +54,7 @@ export default function EducationSection() {
           ))}
 
           {af && (
-            <div className="m-band lg:col-span-4 rounded-3xl bg-gradient-to-br from-brand-500 to-brand-700 text-white p-6 shadow-xl shadow-brand-600/25 flex flex-col justify-between fade-up">
+            <div className="lg:col-span-4 rounded-3xl bg-gradient-to-br from-brand-500 to-brand-700 text-white p-4 sm:p-6 shadow-xl shadow-brand-600/25 flex flex-col justify-between fade-up">
               <div>
                 <span className="inline-flex px-3 py-1 rounded-full bg-white/20 text-xs font-black uppercase tracking-wider mb-3">{af.tag}</span>
                 <h4 className="text-lg font-black mb-3 leading-snug">{af.title}</h4>

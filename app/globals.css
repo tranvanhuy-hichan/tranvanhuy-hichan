@@ -557,10 +557,8 @@ body .font-black { font-weight: 700; }
 body .font-extrabold { font-weight: 600; }
 body .hover\:-translate-y-1:hover, body .hover\:-translate-y-0\.5:hover { transform: none; }
 
-/* Mobile: bỏ khung bao ngoài của các khối lớn (.m-flat); khối có màu thì tràn hết chiều ngang (.m-band). */
+/* Mobile: khối màu lớn (.m-band) tràn hết chiều ngang. */
 @media (max-width: 639px) {
-  .m-flat { background: transparent; border-width: 0 0 1px; border-radius: 0; box-shadow: none; padding: 0 0 1.5rem; }
-  .fade-up:last-child > .m-flat, .m-flat.fade-right:last-child, .m-flat:has(+ .m-band) { border-bottom-width: 0; }
   body .m-band { margin-inline: -1rem; border-radius: 0; box-shadow: none; }
   /* Ô thông tin liên hệ thành dòng phẳng */
   body .m-rows .pf-inset { background: transparent; border-width: 0 0 1px; border-radius: 0; padding: 0.5rem 0; }
