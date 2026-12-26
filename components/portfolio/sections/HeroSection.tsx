@@ -13,13 +13,6 @@ const DEFAULT_TAGLINES = [
   'Java Spring Boot & Next.js',
 ];
 
-const FLOATERS = [
-  { label: 'Spring Boot', icon: 'springboot', color: '6DB33F', pos: 'top-2 -left-2 lg:-left-6', delay: '0s' },
-  { label: 'Next.js', icon: 'nextdotjs', color: 'ffffff', pos: 'top-16 -right-2', delay: '-1.5s' },
-  { label: 'AI Agents', icon: 'probot', color: '10A37F', pos: 'bottom-16 -left-4 lg:-left-10', delay: '-3s' },
-  { label: 'PostgreSQL', icon: 'postgresql', color: '6F9BEF', pos: 'bottom-2 right-4', delay: '-4.5s' },
-];
-
 export default function HeroSection() {
   const store = usePortfolio();
   const sound = useSoundEffects();
@@ -86,18 +79,15 @@ export default function HeroSection() {
   return (
     <section id="hero" className="relative min-h-[85vh] flex flex-col justify-center pt-12 sm:pt-16 pb-16 px-4 sm:px-6 overflow-hidden">
       <div className="absolute inset-0 pointer-events-none pf-dots opacity-60" />
-      <div className="pf-aurora pf-aurora-1 absolute -top-24 -left-24 w-80 h-80 rounded-full bg-brand-200/60 blur-3xl pointer-events-none" />
-      <div className="pf-aurora pf-aurora-2 absolute bottom-0 right-0 w-96 h-96 rounded-full bg-brand-300/40 blur-3xl pointer-events-none" />
-      <div className="pf-aurora pf-aurora-3 absolute top-1/3 left-1/2 w-72 h-72 rounded-full bg-emerald-300/20 blur-3xl pointer-events-none" />
 
 
       <div className="relative z-10 w-full max-w-[var(--page-max)] mx-auto min-w-0">
         <div className="grid lg:grid-cols-12 gap-10 lg:gap-8 items-center min-w-0 w-full">
           <div className="lg:col-span-7 flex flex-col items-center lg:items-start text-center lg:text-left fade-left min-w-0">
             <div className="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 mb-5">
-              <span className="pf-pill pf-pill-mint -rotate-3 text-sm px-4 py-1.5">Software Developer</span>
-              <span className="pf-pill pf-pill-sun rotate-2 text-sm px-4 py-1.5">Nhận dự án</span>
-              <span className="pf-pill pf-pill-sky -rotate-1 text-xs px-3 py-1.5">
+              <span className="pf-pill pf-pill-mint text-sm px-4 py-1.5">Software Developer</span>
+              <span className="pf-pill pf-pill-sun text-sm px-4 py-1.5">Nhận dự án</span>
+              <span className="pf-pill pf-pill-sky text-xs px-3 py-1.5">
                 <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0" />
                 <span className="whitespace-normal text-left">{personal.statusTag || personal.availability}</span>
               </span>
@@ -151,7 +141,7 @@ export default function HeroSection() {
           <div className="lg:col-span-5 fade-right w-full min-w-0 flex justify-center lg:justify-end">
             <div className="relative w-full max-w-xs sm:max-w-sm lg:max-w-none flex justify-center lg:justify-end">
               {personal.avatar ? (
-                <div className="relative w-full max-w-xs sm:max-w-sm -rotate-2 pf-float">
+                <div className="relative w-full max-w-xs sm:max-w-sm pf-float">
                   <div className="absolute inset-0 translate-x-3 translate-y-3 rounded-[2rem] bg-brand-300" />
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={withBase(personal.avatar)} alt={personal.name} className="relative w-full h-auto object-cover aspect-square rounded-[2rem] border-4 border-white shadow-xl" />
@@ -159,13 +149,6 @@ export default function HeroSection() {
               ) : (
                 <HeroIllustration className="w-full max-w-sm sm:max-w-md lg:max-w-none h-auto" />
               )}
-              {FLOATERS.map((f) => (
-                <span key={f.label} className={`pf-floater hidden sm:inline-flex ${f.pos}`} style={{ animationDelay: f.delay }}>
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={`https://cdn.simpleicons.org/${f.icon}/${f.color}`} alt="" className="w-4 h-4" />
-                  {f.label}
-                </span>
-              ))}
             </div>
           </div>
         </div>

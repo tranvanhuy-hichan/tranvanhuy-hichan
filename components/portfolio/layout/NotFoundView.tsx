@@ -4,7 +4,7 @@ export default function NotFoundView() {
   return (
     <main className="flex items-center justify-center px-4 sm:px-6 py-16">
       <div className="max-w-lg w-full text-center pf-card p-8 sm:p-12">
-        <span className="pf-pill pf-pill-sun -rotate-3 mb-4">Lỗi 404</span>
+        <span className="pf-pill pf-pill-sun mb-4">Lỗi 404</span>
         <h1 className="pf-heading text-7xl sm:text-8xl mb-4">
           4<span className="pf-brand">0</span>4
         </h1>

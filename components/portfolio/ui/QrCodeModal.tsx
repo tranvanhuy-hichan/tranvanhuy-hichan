@@ -69,7 +69,7 @@ export default function QrCodeModal({
         </button>
 
         <div className="relative mb-5">
-          <span className="pf-pill pf-pill-sky -rotate-2 mb-2">{isVi ? 'QUÉT MÃ TRUY CẬP' : 'SCAN TO VISIT'}</span>
+          <span className="pf-pill pf-pill-sky mb-2">{isVi ? 'QUÉT MÃ TRUY CẬP' : 'SCAN TO VISIT'}</span>
           <h3 className="text-2xl font-black pf-title tracking-tight">{isVi ? 'Mã QR Portfolio' : 'Portfolio QR Code'}</h3>
           <p className="text-sm pf-soft font-semibold mt-1">
             {isVi

@@ -54,7 +54,7 @@ export default function EducationSection() {
           ))}
 
           {af && (
-            <div className="lg:col-span-4 rounded-3xl bg-gradient-to-br from-brand-500 to-brand-700 text-white p-6 shadow-xl shadow-brand-600/25 flex flex-col justify-between rotate-1 fade-up">
+            <div className="lg:col-span-4 rounded-3xl bg-gradient-to-br from-brand-500 to-brand-700 text-white p-6 shadow-xl shadow-brand-600/25 flex flex-col justify-between fade-up">
               <div>
                 <span className="inline-flex px-3 py-1 rounded-full bg-white/20 text-xs font-black uppercase tracking-wider mb-3">{af.tag}</span>
                 <h4 className="text-lg font-black mb-3 leading-snug">{af.title}</h4>

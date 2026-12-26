@@ -81,7 +81,7 @@ export default function ContactSection() {
           {/* Left column */}
           <div className="lg:col-span-5 flex flex-col justify-between pf-card p-6 sm:p-8 fade-left">
             <div>
-              <span className="pf-pill pf-pill-mint -rotate-2 mb-3">{isVi ? 'Kết nối chuyên môn' : 'Tech Networking'}</span>
+              <span className="pf-pill pf-pill-mint mb-3">{isVi ? 'Kết nối chuyên môn' : 'Tech Networking'}</span>
               <h3 className="text-xl sm:text-2xl font-black pf-title leading-snug">
                 {isVi ? 'Liên hệ & Trao đổi Công nghệ' : "Let's Connect & Collaborate"}
               </h3>
