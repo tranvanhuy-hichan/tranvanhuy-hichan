@@ -79,7 +79,7 @@ export default function ContactSection() {
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-stretch">
           {/* Left column */}
-          <div className="lg:col-span-5 flex flex-col justify-between pf-card p-6 sm:p-8 fade-left">
+          <div className="m-flat lg:col-span-5 flex flex-col justify-between pf-card p-6 sm:p-8 fade-left">
             <div>
               <span className="pf-pill pf-pill-mint mb-3">{isVi ? 'Kết nối chuyên môn' : 'Tech Networking'}</span>
               <h3 className="text-xl sm:text-2xl font-black pf-title leading-snug">
@@ -154,7 +154,7 @@ export default function ContactSection() {
           </div>
 
           {/* Right column: form */}
-          <div className="lg:col-span-7 pf-card p-6 sm:p-8 fade-right flex flex-col h-full">
+          <div className="m-flat lg:col-span-7 pf-card p-6 sm:p-8 fade-right flex flex-col h-full">
             <div className="mb-5">
               <h3 className="text-xl sm:text-2xl font-black pf-title">{store.ui.sendMessageTitle || 'Send a Direct Message'}</h3>
               <p className="text-sm pf-soft font-semibold mt-1">

@@ -23,7 +23,7 @@ export default function ExperienceSection() {
                 }`}
               />
 
-              <div className="pf-card pf-card-hover p-5 sm:p-7">
+              <div className="pf-card pf-card-hover m-flat p-5 sm:p-7">
                 <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-2 sm:gap-3 mb-4 pb-4 border-b pf-bd">
                   <div className="space-y-1 min-w-0">
                     <h3 className="text-lg sm:text-xl font-black pf-title leading-snug break-words">{exp.position}</h3>
