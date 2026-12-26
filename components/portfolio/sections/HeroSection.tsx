@@ -81,7 +81,7 @@ export default function HeroSection() {
       <div className="absolute inset-0 pointer-events-none pf-dots opacity-60" />
 
 
-      <div className="relative z-10 w-full max-w-[var(--page-max)] mx-auto min-w-0">
+      <div className="relative z-10 w-full max-w-6xl mx-auto min-w-0">
         <div className="grid lg:grid-cols-12 gap-10 lg:gap-8 items-center min-w-0 w-full">
           <div className="lg:col-span-7 flex flex-col items-center lg:items-start text-center lg:text-left fade-left min-w-0">
             <div className="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 mb-5">
