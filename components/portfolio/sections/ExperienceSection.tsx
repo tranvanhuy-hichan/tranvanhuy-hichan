@@ -18,7 +18,7 @@ export default function ExperienceSection() {
           {store.experiences.map((exp: any, i: number) => (
             <div key={exp.id} className="relative fade-up">
               <div
-                className={`absolute -left-[31px] sm:-left-[57px] top-7 w-5 h-5 sm:w-6 sm:h-6 rounded-full border-4 border-[var(--pf-bg)] ${
+                className={`absolute -left-[31px] sm:-left-[57px] top-1 sm:top-7 w-5 h-5 sm:w-6 sm:h-6 rounded-full border-4 border-[var(--pf-bg)] ${
                   i === 0 ? 'bg-brand-500 ring-4 ring-brand-500/25' : 'bg-brand-300'
                 }`}
               />
