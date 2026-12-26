@@ -81,13 +81,13 @@ export default function ContactSection() {
               <h3 className="text-xl sm:text-2xl font-black pf-title leading-snug">
                 {isVi ? 'Liên hệ & Trao đổi Công nghệ' : "Let's Connect & Collaborate"}
               </h3>
-              <p className="text-sm pf-soft font-semibold leading-relaxed mt-2 mb-5">
+              <p className="text-sm pf-soft font-semibold leading-relaxed mt-2 mb-5 hidden sm:block">
                 {isVi
                   ? 'Tôi luôn cởi mở kết nối với các lập trình viên, chia sẻ chuyên môn kỹ thuật hoặc trao đổi về các dự án phần mềm & giải pháp AI.'
                   : 'Always open to connecting with fellow engineers, sharing technical insights, or discussing impactful software and AI solutions.'}
               </p>
 
-              <div className="space-y-3 mb-5">
+              <div className="m-rows mt-3 sm:mt-0 mb-4 sm:mb-5 sm:space-y-3">
                 <div className="pf-inset p-3.5 flex items-center justify-between gap-2">
                   <div className="min-w-0">
                     <p className={infoLabel}>Email</p>
@@ -127,7 +127,7 @@ export default function ContactSection() {
                 <button
                   type="button"
                   onClick={() => setShowQrModal(true)}
-                  className="w-full text-left pf-inset p-3.5 hover:border-[#0ea5e9] transition-colors cursor-pointer flex items-center justify-between gap-3"
+                  className="w-full text-left pf-inset p-3.5 hover:border-[#0ea5e9] transition-colors cursor-pointer hidden sm:flex items-center justify-between gap-3"
                 >
                   <div className="flex items-center gap-3 min-w-0">
                     <span className="w-10 h-10 rounded-2xl bg-[var(--pf-brand-soft)] pf-brand flex items-center justify-center shrink-0">
