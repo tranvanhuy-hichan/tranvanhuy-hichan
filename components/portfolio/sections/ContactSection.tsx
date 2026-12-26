@@ -47,7 +47,7 @@ export default function ContactSection() {
           <h3 className="text-xl sm:text-2xl font-black pf-title mb-4">
             {isVi ? 'Kết nối với mình qua' : 'Connect with me via'}
           </h3>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4">
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
             {p.socials?.linkedin && (
               <a href={p.socials.linkedin} target="_blank" rel="noopener" className={socialCard}>
                 <span className="w-12 h-12 rounded-2xl bg-[#d9f1ff] text-[#0a66c2] flex items-center justify-center"><IconLinkedin className="w-6 h-6" /></span>
